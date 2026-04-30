@@ -1,0 +1,231 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Noto+Sans+JP:wght@300;400;500;600;700&family=Noto+Serif+JP:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* 和風・自然をイメージした落ち着いた色調 */
+    --background: 40 20% 98%;
+    --foreground: 220 20% 15%;
+
+    --card: 40 15% 99%;
+    --card-foreground: 220 20% 15%;
+
+    --popover: 40 15% 99%;
+    --popover-foreground: 220 20% 15%;
+
+    /* 藍色 - Deep Indigo Blue (和風の藍) */
+    --primary: 220 45% 25%;
+    --primary-foreground: 40 20% 98%;
+
+    /* 松葉色 - Pine Green (和風の緑) */
+    --secondary: 150 25% 35%;
+    --secondary-foreground: 40 20% 98%;
+
+    /* 生成り - Off-white natural tone */
+    --muted: 40 15% 93%;
+    --muted-foreground: 220 15% 40%;
+
+    /* 深緑 - Forest accent */
+    --accent: 160 30% 30%;
+    --accent-foreground: 40 20% 98%;
+
+    --destructive: 0 65% 50%;
+    --destructive-foreground: 40 20% 98%;
+
+    --border: 40 15% 88%;
+    --input: 40 15% 88%;
+    --ring: 220 45% 25%;
+
+    --radius: 0.5rem;
+
+    /* Section title colors */
+    --title-primary: 220 50% 18%;
+    --title-accent: 165 35% 28%;
+
+    /* Japanese-inspired gradients */
+    --gradient-ocean: linear-gradient(135deg, hsl(220 45% 25%) 0%, hsl(200 35% 35%) 50%, hsl(180 30% 40%) 100%);
+    --gradient-mountain: linear-gradient(180deg, hsl(40 15% 97%) 0%, hsl(40 10% 94%) 100%);
+    --gradient-sky: linear-gradient(180deg, hsl(40 20% 98%) 0%, hsl(40 15% 95%) 100%);
+    --gradient-sunset: linear-gradient(135deg, hsl(220 45% 25%) 0%, hsl(240 35% 30%) 100%);
+    --gradient-washi: linear-gradient(180deg, hsl(40 20% 97%) 0%, hsl(35 15% 92%) 100%);
+    --gradient-title: linear-gradient(135deg, hsl(220 50% 18%) 0%, hsl(200 40% 28%) 100%);
+    
+    /* Typography - Japanese corporate standard */
+    --font-sans: 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', 'Meiryo', sans-serif;
+    --font-serif: 'Noto Serif JP', 'Hiragino Mincho ProN', 'Yu Mincho', serif;
+    --font-display: 'Cormorant Garamond', 'Noto Serif JP', serif;
+
+    /* Refined shadows */
+    --shadow-soft: 0 4px 24px -8px hsl(220 45% 25% / 0.08);
+    --shadow-medium: 0 8px 32px -8px hsl(220 45% 25% / 0.12);
+    --shadow-large: 0 16px 48px -16px hsl(220 45% 25% / 0.15);
+    
+    /* Icon backgrounds */
+    --icon-bg: linear-gradient(145deg, hsl(40 20% 96%) 0%, hsl(40 15% 92%) 100%);
+    --icon-border: hsl(220 45% 25% / 0.08);
+
+    --sidebar-background: 40 15% 98%;
+    --sidebar-foreground: 220 15% 25%;
+    --sidebar-primary: 220 45% 25%;
+    --sidebar-primary-foreground: 40 20% 98%;
+    --sidebar-accent: 40 10% 95%;
+    --sidebar-accent-foreground: 220 15% 25%;
+    --sidebar-border: 40 15% 90%;
+    --sidebar-ring: 220 45% 35%;
+  }
+
+  .dark {
+    --background: 220 25% 8%;
+    --foreground: 40 15% 95%;
+
+    --card: 220 25% 10%;
+    --card-foreground: 40 15% 95%;
+
+    --popover: 220 25% 10%;
+    --popover-foreground: 40 15% 95%;
+
+    --primary: 200 40% 50%;
+    --primary-foreground: 220 25% 8%;
+
+    --secondary: 160 30% 40%;
+    --secondary-foreground: 40 15% 95%;
+
+    --muted: 220 20% 15%;
+    --muted-foreground: 40 10% 60%;
+
+    --accent: 170 35% 40%;
+    --accent-foreground: 40 15% 95%;
+
+    --destructive: 0 55% 45%;
+    --destructive-foreground: 40 15% 95%;
+
+    --border: 220 20% 18%;
+    --input: 220 20% 18%;
+    --ring: 200 40% 50%;
+
+    --gradient-ocean: linear-gradient(135deg, hsl(220 40% 20%) 0%, hsl(200 30% 30%) 50%, hsl(180 25% 35%) 100%);
+    --gradient-mountain: linear-gradient(180deg, hsl(220 25% 10%) 0%, hsl(220 20% 12%) 100%);
+    --gradient-sky: linear-gradient(180deg, hsl(220 25% 8%) 0%, hsl(220 20% 10%) 100%);
+    --gradient-sunset: linear-gradient(135deg, hsl(220 40% 20%) 0%, hsl(240 30% 25%) 100%);
+    --gradient-washi: linear-gradient(180deg, hsl(220 25% 10%) 0%, hsl(220 20% 12%) 100%);
+
+    --sidebar-background: 220 25% 8%;
+    --sidebar-foreground: 40 10% 95%;
+    --sidebar-primary: 200 40% 50%;
+    --sidebar-primary-foreground: 220 25% 8%;
+    --sidebar-accent: 220 20% 12%;
+    --sidebar-accent-foreground: 40 10% 95%;
+    --sidebar-border: 220 20% 15%;
+    --sidebar-ring: 200 40% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: var(--font-sans);
+  }
+}
+
+@layer components {
+  .gradient-ocean {
+    background: var(--gradient-ocean);
+  }
+
+  .gradient-mountain {
+    background: var(--gradient-mountain);
+  }
+
+  .gradient-sky {
+    background: var(--gradient-sky);
+  }
+
+  .gradient-sunset {
+    background: var(--gradient-sunset);
+  }
+
+  .gradient-washi {
+    background: var(--gradient-washi);
+  }
+
+  .text-gradient-ocean {
+    background: var(--gradient-ocean);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .text-gradient-title {
+    background: var(--gradient-title);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .section-title {
+    color: hsl(var(--title-primary));
+    letter-spacing: 0.02em;
+  }
+
+  .font-serif {
+    font-family: var(--font-serif);
+  }
+
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .icon-premium {
+    background: var(--icon-bg);
+    border: 1px solid var(--icon-border);
+    box-shadow: 
+      0 2px 8px -2px hsl(220 45% 25% / 0.06),
+      inset 0 1px 0 hsl(0 0% 100% / 0.5);
+  }
+
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+
+  .shadow-medium {
+    box-shadow: var(--shadow-medium);
+  }
+
+  .shadow-large {
+    box-shadow: var(--shadow-large);
+  }
+
+  /* Japanese-inspired decorative elements */
+  .border-accent-subtle {
+    border-color: hsl(var(--primary) / 0.1);
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer utilities {
+  .animation-delay-200 {
+    animation-delay: 200ms;
+  }
+
+  .animation-delay-400 {
+    animation-delay: 400ms;
+  }
+
+  .animation-delay-600 {
+    animation-delay: 600ms;
+  }
+}
